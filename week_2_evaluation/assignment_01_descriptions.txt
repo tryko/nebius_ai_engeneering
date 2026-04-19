@@ -1,0 +1,632 @@
+============================================================
+Product 1: Apple iPhone 15 Pro
+============================================================
+
+The Apple iPhone 15 Pro features a powerful A17 Pro chip and a 120 Hz ProMotion display for a seamless and responsive user experience.
+Its compact design fits comfortably in the hand, making it a great option for those who value portability.
+The iPhone 15 Pro also boasts a durable titanium frame and Ceramic Shield glass, which provides long-lasting protection against everyday wear and tear.
+The device supports USB-C fast charging for convenient and efficient charging.
+Apple warranties the iPhone 15 Pro for 1 year.
+
+  Latency: 1131.88ms | Input tokens: 524 | Output tokens: 103 | Cost: $2.499e-05
+  Words: 85 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 2: Samsung Galaxy S24 Ultra
+============================================================
+
+The Samsung Galaxy S24 Ultra features a 200 MP camera, ideal for capturing stunning photos and videos.
+This device also supports the S-Pen, allowing users to take precise notes and annotate documents with ease.
+The 120 Hz AMOLED display provides a seamless viewing experience.
+Crafted with sustainably sourced materials, this phone boasts a durable Armor Aluminum frame and a shatter-resistant Gorilla Glass Victus screen.
+Backed by a 1-year limited warranty, the Samsung Galaxy S24 Ultra offers peace of mind for its users.
+
+  Latency: 673.09ms | Input tokens: 527 | Output tokens: 109 | Cost: $2.562e-05
+  Words: 82 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 3: Google Pixel 8 Pro
+============================================================
+
+The Google Pixel 8 Pro features a Tensor G3 chip and a 50 MP camera, making it a capable smartphone.
+The Magic Eraser offers advanced image editing capabilities.
+A matte glass back and aluminum frame provide a sleek and durable design.
+With a 4.7/5 rating, it has received positive reviews from users.
+A 1-year limited warranty is included for added peace of mind.
+
+  Latency: 538.73ms | Input tokens: 525 | Output tokens: 83 | Cost: $2.322e-05
+  Words: 63 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 4: Sony WH‑1000XM5 Headphones
+============================================================
+
+The Sony WH-1000XM5 Headphones feature active noise cancelling technology, providing a more immersive listening experience.
+The headphones boast up to 30 hours of battery life with wireless listening, ensuring extended usage without needing to recharge.
+Equipped with Bluetooth 5.2, they offer stable and fast wireless connectivity.
+A large capacity allows for increased comfort during extended wear.
+The earcups are crafted with synthetic leather, providing a luxurious feel.
+This product is covered by a 1-year limited warranty.
+
+  Latency: 653.76ms | Input tokens: 524 | Output tokens: 102 | Cost: $2.49e-05
+  Words: 76 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 5: Bose QuietComfort Ultra Earbuds
+============================================================
+
+The Bose QuietComfort Ultra Earbuds feature CustomTune sound calibration, which perfectly tunes the audio to your personal hearing.
+Advanced Noise Cancellation technology reduces distractions, keeping you focused on your surroundings.
+These earbuds also come with silicone ear tips and are designed with an award-winning design.
+Additionally, they are water-resistant with an IPX4 rating.
+The Bose QuietComfort Ultra Earbuds are backed by a 1-year limited warranty.
+
+  Latency: 622.2ms | Input tokens: 518 | Output tokens: 91 | Cost: $2.373e-05
+  Words: 65 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 6: Amazon Echo Dot (5th Gen)
+============================================================
+
+The Amazon Echo Dot (5th Gen) brings the convenience and functionality of Alexa to your home.
+This compact device features the Alexa voice assistant, making it easy to play music, set reminders, and control other smart devices with just your voice.
+Additionally, the Echo Dot includes a temperature sensor, keeping you informed about the temperature in your space.
+For a richer sound experience, improved bass enhances the audio quality.
+The device's exterior is wrapped in sustainably sourced recycled fabric mesh, giving it a unique and eco-friendly look.
+It also comes with a 1-year limited warranty for added peace of mind.
+
+  Latency: 1011.46ms | Input tokens: 514 | Output tokens: 122 | Cost: $2.64e-05
+  Words: 100 | Fluency: good | Tone: good | Length: ok
+
+============================================================
+Product 7: Dell XPS 13 9310 Laptop
+============================================================
+
+The Dell XPS 13 9310 Laptop features a 13.4″ FHD+ display, powered by an Intel Core i5 processor.
+The trim design of the XPS 13 boasts a compact build, making it easy to take on the go.
+The palmrest is crafted with CNC aluminum, while the surrounding structure showcases a durable finish.
+The palmrest itself features a carbon-fiber design for added durability.
+The laptop's connectivity is bolstered by Thunderbolt 4.
+The XPS 13 9310 is backed by a 1-year limited hardware warranty for added peace of mind.
+
+  Latency: 739.46ms | Input tokens: 532 | Output tokens: 124 | Cost: $2.712e-05
+  Words: 87 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 8: Apple MacBook Air 13″ (M3)
+============================================================
+
+The Apple MacBook Air 13" features the powerful M3 chip, ideal for demanding tasks.
+Its 18-hour battery life allows you to use it on the go without needing to recharge.
+A 1080p camera provides crisp video conferencing capabilities.
+Made from recycled aluminum in a robust unibody design, this MacBook Air is also energy efficient and designed to conserve resources.
+It's backed by a 1-year limited warranty.
+
+  Latency: 578.18ms | Input tokens: 523 | Output tokens: 88 | Cost: $2.361e-05
+  Words: 66 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 9: Microsoft Surface Pro 10
+============================================================
+
+The Microsoft Surface Pro 10 is a compact tablet with a powerful Intel Core Ultra processor at its core.
+Its 13-inch PixelSense display delivers stunning visuals, and the detachable keyboard allows for seamless transitions between typing and exploring.
+The device's sturdy magnesium alloy chassis ensures a durable and long-lasting experience.
+With a comprehensive 1-year limited warranty, you can trust the Surface Pro 10 to perform with ease.
+
+  Latency: 1067.9ms | Input tokens: 516 | Output tokens: 84 | Cost: $2.304e-05
+  Words: 67 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 10: Garmin Forerunner 255
+============================================================
+
+The Garmin Forerunner 255 is a high-performance GPS running watch made with a durable fiber-reinforced polymer construction.
+Equipped with advanced features such as multi-band GPS and HRV status, this watch provides accurate distance and heart rate monitoring.
+Additionally, it boasts a long battery life of up to 14 days on a single charge.
+With a rating of 4.7 out of 5 from satisfied customers, the Garmin Forerunner 255 is a reliable choice for runners and athletes.
+It comes with a 1-year limited warranty.
+
+  Latency: 680.7ms | Input tokens: 526 | Output tokens: 112 | Cost: $2.586e-05
+  Words: 83 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 11: Fitbit Charge 6
+============================================================
+
+The Fitbit Charge 6 features a heart-rate monitor for keeping track of your daily activity.
+A built-in GPS also allows you to track your runs and bike rides with precision.
+With a battery life of up to 7 days, you can wear the Charge 6 without worrying about it running out of power.
+This device comes in multiple color options to fit your personal style.
+The durable aluminum case provides a rugged and long-lasting construction.
+The Fitbit Charge 6 comes with a 1-year limited warranty for added peace of mind.
+
+  Latency: 673.64ms | Input tokens: 518 | Output tokens: 109 | Cost: $2.535e-05
+  Words: 90 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 12: GoPro HERO12 Black
+============================================================
+
+Capture life's adventures with the GoPro HERO12 Black, a rugged and versatile camera that's designed to withstand the toughest conditions.
+Made from a durable polycarbonate material, it's equipped with a range of advanced features, including 5.3K60 video recording and ultra-stable image stabilization courtesy of HyperSmooth 6.0.
+Whether you're underwater or immersed in the action, this camera is waterproof to 10 meters.
+Its large capacity ensures extended recording and storage of your epic moments, protected by a 1-year limited warranty.
+
+  Latency: 781.11ms | Input tokens: 524 | Output tokens: 111 | Cost: $2.571e-05
+  Words: 79 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 13: DJI Mini 4 Pro Drone
+============================================================
+
+The DJI Mini 4 Pro Drone features a composite plastic design, providing a lightweight construction that weighs less than 250 grams.
+It captures smooth 4K/60fps video with impressive clarity and greatly minimizes risk of accidents with advanced omnidirectional obstacle sensing.
+Well-regarded by experts and customers alike, the DJI Mini 4 Pro Drone boasts a 4.7-star rating, ensuring reliable performance in a wide range of applications.
+It is backed by a 1-year limited warranty for added protection.
+
+  Latency: 659.63ms | Input tokens: 526 | Output tokens: 105 | Cost: $2.523e-05
+  Words: 76 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 14: Nintendo Switch OLED
+============================================================
+
+The Nintendo Switch OLED features a 7″ OLED screen that offers a higher level of contrast and a wider range of colors, allowing for a more immersive gaming experience.
+This versatile console can be used in either docked mode for a larger screen and smooth gameplay, or handheld mode for convenience on the go.
+With 64 GB of storage, you have ample space to hold all your favorite games and content.
+The console's plastic chassis ensures durability, while the compact design allows for easy transportation.
+The Nintendo Switch OLED comes with a 1-year limited warranty.
+
+  Latency: 1463.1ms | Input tokens: 517 | Output tokens: 112 | Cost: $2.559e-05
+  Words: 95 | Fluency: good | Tone: good | Length: ok
+
+============================================================
+Product 15: PlayStation 5 Slim
+============================================================
+
+The PlayStation 5 Slim boasts impressive specs, featuring ray tracing for lifelike visuals and a haptic feedback controller that provides immersive gaming experiences.
+Its 1 TB solid-state drive enables seamless gameplay.
+The console's long-lasting battery keeps you entertained for extended periods.
+Its plastic shell is durable and sturdy.
+We stand behind our product with a 1-year limited warranty.
+
+  Latency: 491.82ms | Input tokens: 516 | Output tokens: 75 | Cost: $2.223e-05
+  Words: 58 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 16: Xbox Series X
+============================================================
+
+The Xbox Series X is a powerful gaming console featuring a 12 TFLOPS GPU and a 1 TB SSD for rapid loading and seamless gameplay.
+It also supports 4K resolution at 120 Hz for a visually stunning experience.
+The console boasts a long-lasting battery life, allowing you to play for extended periods without interruptions.
+Its matte black casing provides a sleek aesthetic.
+The Xbox Series X is backed by a 1-year limited warranty.
+
+  Latency: 564.89ms | Input tokens: 525 | Output tokens: 90 | Cost: $2.385e-05
+  Words: 73 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 17: Instant Pot Duo 6‑Quart
+============================================================
+
+The Instant Pot Duo 6-Quart is a versatile 7-in-1 multicooker that simplifies cooking and meal preparation.
+The stainless steel inner pot is made from durable 18/8 stainless steel, providing great heat conductivity.
+Powered by 1000 W of heat, this pot achieves quick results.
+Its lightweight design makes it easy to carry and store.
+With a 1-year limited warranty, you can confidently cook your way to better meals with this reliable multicooker.
+
+  Latency: 970.44ms | Input tokens: 530 | Output tokens: 100 | Cost: $2.49e-05
+  Words: 71 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 18: Keurig K‑Supreme Plus Smart
+============================================================
+
+The Keurig K-Supreme Plus Smart is designed for ease of use, boasting a large 78oz reservoir that can be filled with your preferred water temperature, plus a quick water-release feature for effortless cleaning.
+With its sleek and modern design, featuring a combo of glossy and brushed stainless steel accents, this single-serve coffee maker checks all the boxes.
+BrewID technology automatically adjusts the brew parameters for each specific K-Cup.
+Includes a 1-year limited warranty.
+
+  Latency: 609.75ms | Input tokens: 520 | Output tokens: 97 | Cost: $2.433e-05
+  Words: 73 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 19: Vitamix 5200 Blender
+============================================================
+
+The Vitamix 5200 Blender is a powerhouse blending device featuring a 2-hp motor and variable speed control.
+Its BPA-free Tritan jar is made from sustainably sourced materials, and the self-cleaning design makes maintenance effortless.
+The motor is powerful and efficient, and the blender is backed by a comprehensive 7-year warranty for added peace of mind.
+
+  Latency: 500.71ms | Input tokens: 521 | Output tokens: 76 | Cost: $2.247e-05
+  Words: 55 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 20: Dyson V15 Detect Vacuum
+============================================================
+
+The Dyson V15 Detect Vacuum is a powerful and efficient cleaning solution.
+Its advanced feature set includes laser dust detection, which provides real-time visibility of invisible dust and dirt, and HEPA filtration, which captures 99.97% of microscopic dust and allergens.
+With a 60-minute run-time, you can tackle cleaning tasks without interruption.
+The vacuum's energy-efficient design and robust construction, featuring polycarbonate and aluminum, ensure a reliable and long-lasting performance.
+Backed by a comprehensive 2-year parts and labor warranty for added peace of mind.
+
+  Latency: 682.08ms | Input tokens: 521 | Output tokens: 114 | Cost: $2.589e-05
+  Words: 82 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 21: iRobot Roomba j7+
+============================================================
+
+The iRobot Roomba j7+ is a powerful vacuum cleaner with advanced PrecisionVision navigation that enables it to expertly navigate around clutter and obstacles in your home.
+This smart robot uses a combination of visual and sensor navigation to identify and adapt to changing environments.
+The Roomba j7+ also features a self-emptying Clean Base that deposits dirt and debris into a holding bin inside the unit, eliminating the need for frequent emptying.
+Additionally, this model is compatible with Alexa, allowing for seamless voice control integration.
+Its award-winning design sets it apart from other robot vacuums.
+The iRobot Roomba j7+ has a plastic housing that delivers durability and ease of use, and is backed by a 1-year limited warranty.
+
+  Latency: 953.75ms | Input tokens: 517 | Output tokens: 149 | Cost: $2.892e-05
+  Words: 117 | Fluency: good | Tone: good | Length: bad
+
+============================================================
+Product 22: Yeti Rambler 20 oz Tumbler
+============================================================
+
+The Yeti Rambler 20 oz Tumbler is crafted from kitchen-grade stainless steel, providing a durable and long-lasting container for hot or cold beverages.
+A double-wall vacuum insulated design helps to keep drinks at the desired temperature, while the MagSlider lid ensures a secure, leak-resistant closure.
+Compact in size, this tumbler is perfect for everyday use and on-the-go adventures.
+Backed by a 5-year warranty.
+
+  Latency: 572.4ms | Input tokens: 520 | Output tokens: 90 | Cost: $2.37e-05
+  Words: 63 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 23: Stanley Quencher H2.0 40 oz
+============================================================
+
+The Stanley Quencher H2.0 40 oz is a drink container made from recycled stainless steel.
+Its vacuum insulated design helps to keep your drink hot or cold for hours.
+A flow-state lid makes sipping easy and convenient, while its design allows it to fit comfortably in a cup holder.
+The Stanley Quencher H2.0 40 oz also features long-lasting battery-free design.
+It's backed by a lifetime warranty.
+
+  Latency: 656.39ms | Input tokens: 520 | Output tokens: 90 | Cost: $2.37e-05
+  Words: 66 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 24: Hydro Flask 32 oz Wide Mouth
+============================================================
+
+The Hydro Flask 32 oz Wide Mouth is a versatile and compact water bottle made from pro-grade stainless steel, providing durability and resistance to rust.
+Featuring TempShield insulation, this bottle keeps drinks hot or cold for hours, while the Color Last powder coat ensures the vibrant color stays fresh for a long time.
+The stainless steel allows for cold temperatures and is easy to clean, and an unconditional lifetime warranty guarantees your product will last for years to come.
+
+  Latency: 562.58ms | Input tokens: 512 | Output tokens: 90 | Cost: $2.346e-05
+  Words: 79 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 25: Contigo Autoseal West Loop 16 oz
+============================================================
+
+The Contigo Autoseal West Loop 16 oz is a compact flask made from high-quality stainless steel.
+Its double-walled insulation keeps liquids at the ideal temperature for hours, while the autoseal spill-proof lid ensures a secure and leak-free drinking experience.
+
+  Latency: 438.76ms | Input tokens: 516 | Output tokens: 54 | Cost: $2.034e-05
+  Words: 39 | Fluency: good | Tone: good | Length: bad
+
+============================================================
+Product 26: Nike Air Zoom Pegasus 40
+============================================================
+
+The Nike Air Zoom Pegasus 40 features a responsive React foam midsole for seamless energy return and a lightweight feel.
+The shoe also boasts Zoom Air units in the heel for added cushioning, and an engineered mesh upper for breathability and flexibility.
+Built with a combination of textile and synthetic materials, this running shoe is designed to be energy efficient for extended wear.
+It's backed by a 2-year limited warranty.
+
+  Latency: 585.49ms | Input tokens: 514 | Output tokens: 85 | Cost: $2.307e-05
+  Words: 70 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 27: Adidas Ultraboost Light
+============================================================
+
+The Adidas Ultraboost Light is a prestigious running shoe that boasts a Light BOOST midsole, crafted to provide superior cushioning and energy return.
+A snug, breathable Primeknit+ upper wraps around the foot, while Continental rubber ensures traction on a variety of surfaces.
+Proven by a high rating of 4.7 out of 5, this shoe is a reliable choice for runners looking for comfort and performance.
+
+  Latency: 574.27ms | Input tokens: 521 | Output tokens: 85 | Cost: $2.328e-05
+  Words: 65 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 28: The North Face ThermoBall Eco Jacket
+============================================================
+
+The North Face ThermoBall Eco Jacket is a versatile and compact jacket designed for outdoor enthusiasts.
+Made from 100% recycled nylon, this jacket features synthetic ThermoBall insulation that retains warmth even when wet.
+The DWR (durable water-repellent) finish helps to shed rain and snow, ensuring a dry interior.
+With its compact dimensions and eco-friendly materials, this jacket is a great choice for those who value sustainability and performance.
+The North Face offers a lifetime warranty for added peace of mind.
+
+  Latency: 669.75ms | Input tokens: 513 | Output tokens: 103 | Cost: $2.466e-05
+  Words: 80 | Fluency: ok | Tone: good | Length: good
+
+  Violations:
+    [FLUENCY] Bracket found: (durable water-repellent)
+
+============================================================
+Product 29: Patagonia Black Hole 32 L Backpack
+============================================================
+
+The Patagonia Black Hole 32 L Backpack is a weather-resistant backpack designed for outdoor enthusiasts.
+Its durable 100% recycled polyester ripstop construction ensures longevity, while the laptop sleeve protects your device from impacts.
+Padded straps provide all-day comfort, and the large capacity allows for ample gear storage.
+Patagonia stands behind its quality with a lifetime warranty.
+
+  Latency: 508.94ms | Input tokens: 518 | Output tokens: 74 | Cost: $2.22e-05
+  Words: 56 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 30: Osprey Farpoint 40
+============================================================
+
+The Osprey Farpoint 40 is designed with energy efficiency and versatility in mind.
+This bag features a stowaway harness and a dedicated laptop sleeve for safe and convenient transportation of your gear.
+Constructed from durable 450D recycled nylon, the Farpoint 40 boasts a carry-on size that makes it easy to navigate through airport security.
+Osprey backs this product with a lifetime warranty.
+
+  Latency: 922.07ms | Input tokens: 514 | Output tokens: 82 | Cost: $2.28e-05
+  Words: 62 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 31: LEGO Star Wars Millennium Falcon 75192
+============================================================
+
+The LEGO Star Wars Millennium Falcon 75192 features an incredible 7,541 pieces, allowing for a remarkably detailed interior with intricate brickwork and precision design.
+This iconic ship from the Star Wars universe is brought to life with a wealth of minifigures and accessories.
+Constructed from durable ABS plastic bricks, the Millennium Falcon is built to withstand the rigors of repeated play.
+Its long-lasting battery ensures that the ship's iconic details, such as the cockpit and hull, remain stable and secure.
+In the unlikely event of a piece, the LEGO Group offers a lifetime replacement guarantee, ensuring that you can enjoy your Millennium Falcon for years to come.
+
+  Latency: 772.59ms | Input tokens: 520 | Output tokens: 132 | Cost: $2.748e-05
+  Words: 107 | Fluency: good | Tone: good | Length: ok
+
+============================================================
+Product 32: LEGO Icons Botanical Orchid 10311
+============================================================
+
+The LEGO Icons Botanical Orchid 10311 is a beautiful and intricate decorative set featuring 608 pieces.
+This stunning model showcases adjustable blooms, allowing you to customize its appearance.
+The set is crafted with high-quality ABS plastic bricks and comes in multiple color options, ensuring you can tailor the look to your personal style.
+For added peace of mind, this model is backed by a lifetime replacement of missing bricks.
+
+  Latency: 544.28ms | Input tokens: 516 | Output tokens: 83 | Cost: $2.295e-05
+  Words: 69 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 33: Kindle Paperwhite 11th Gen
+============================================================
+
+The Kindle Paperwhite 11th Gen boasts a 6.8″ glare-free display, making it perfect for reading in any light.
+Its compact design fits comfortably in your hand, while its recycled plastic construction provides a durable and eco-friendly build.
+The advanced 10-week battery life ensures you can read for weeks without needing to recharge, and the USB-C port provides a fast and convenient charging experience.
+The Book can be protected with a 1-year limited warranty.
+
+  Latency: 599.72ms | Input tokens: 523 | Output tokens: 95 | Cost: $2.424e-05
+  Words: 73 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 34: Kobo Libra 2
+============================================================
+
+The Kobo Libra 2 features a 7" E Ink Carta display and supports Bluetooth audiobooks.
+Its waterproof IPX8 rating ensures it can withstand accidental exposure to water.
+Weighing in as light as possible, it is built with a durable plastic chassis.
+Backed by a 1-year limited warranty, this e-reader is designed for long-lasting reading and relaxation.
+
+  Latency: 545.27ms | Input tokens: 522 | Output tokens: 80 | Cost: $2.286e-05
+  Words: 56 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 35: Anker Soundcore Motion+ Speaker
+============================================================
+
+The Anker Soundcore Motion+ Speaker delivers high-quality, Hi-Res audio with a powerful 30W output.
+Protected by an IPX7 waterproof design, you can take it anywhere, from the beach to the pool, without worrying about water damage.
+The aluminum grille gives it a premium look and feel, while its energy-efficient design ensures long-lasting battery life.
+Anker backs this product with a comprehensive 18-month warranty.
+
+  Latency: 809.07ms | Input tokens: 516 | Output tokens: 88 | Cost: $2.34e-05
+  Words: 63 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 36: Sonos Move 2
+============================================================
+
+The Sonos Move 2 is a portable smart speaker that seamlessly connects to your home network via WiFi and offers effortless pairing with devices via Bluetooth.
+Its long-lasting 24‑hr battery allows for extended use without the need for recharging, and automatic Trueplay technology ensures perfect sound no matter the location.
+The touch-sensitive controls are housed within a rugged, shock‑resistant shell designed to withstand the demands of on-the-go use.
+With a 4.7/5 rating from satisfied customers, the Sonos Move 2 is a reliable choice for music lovers who want exceptional sound on their terms.
+This product is backed by a 1‑year limited warranty.
+
+  Latency: 846.42ms | Input tokens: 523 | Output tokens: 135 | Cost: $2.784e-05
+  Words: 102 | Fluency: good | Tone: good | Length: ok
+
+============================================================
+Product 37: Philips Hue White & Color Ambiance Starter Kit
+============================================================
+
+The Philips Hue White & Color Ambiance Starter Kit is a comprehensive smart lighting solution that allows you to create a world of colors.
+With 16 million colors at your fingertips, you can tailor the mood and ambiance of your space to suit any occasion.
+This starter kit features Bluetooth and Zigbee connectivity for seamless integration with other Hue devices, and compatible voice controllers enable easy control from anywhere in your home.
+The bulbs are crafted from durable plastic for long-lasting performance, and as a limited edition piece, this kit is a unique addition to any home.
+Philips Hue products also come with a 2-year limited warranty for your peace of mind.
+
+  Latency: 754.36ms | Input tokens: 518 | Output tokens: 128 | Cost: $2.706e-05
+  Words: 112 | Fluency: good | Tone: good | Length: bad
+
+============================================================
+Product 38: TP‑Link Deco XE75 Mesh WiFi 6E
+============================================================
+
+The TP-Link Deco XE75 Mesh WiFi 6E integrates a tri-band AXE5400 to provide robust connectivity.
+Covering expansive areas of up to 7,200 sq.
+ft, a 3-pack configuration ensures stable connections throughout the home.
+Constructed from durable plastic, the Deco XE75 is engineered to withstand the rigors of daily use.
+Additionally, its long-lasting battery further enhances its operational stability.
+Backed by a comprehensive 2-year limited warranty, the TP-Link Deco XE75 provides an elevated home networking experience.
+
+  Latency: 1404.89ms | Input tokens: 532 | Output tokens: 117 | Cost: $2.649e-05
+  Words: 75 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 39: Eufy Video Doorbell Dual
+============================================================
+
+The Eufy Video Doorbell Dual features two cameras providing a clear 2K resolution view of your porch or entryway.
+Package detection notifies you of any suspicious deliveries, allowing you to keep a close eye on your home.
+Its long-lasting battery ensures uninterrupted service without the need for frequent recharging, all housed within a durable plastic body.
+Plus, you can expect reliable performance from this device, backed by a 1-year limited warranty.
+
+  Latency: 588.96ms | Input tokens: 516 | Output tokens: 90 | Cost: $2.358e-05
+  Words: 71 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 40: Blink Outdoor 4
+============================================================
+
+The Blink Outdoor 4 is a wireless security camera that captures 1080p HD video, providing crisp and detailed footage of your surroundings.
+Its durable design is weather-resistant, allowing it to withstand various environmental conditions.
+With a battery life of up to 2 years, this camera requires minimal maintenance.
+Available as a limited edition model, the Blink Outdoor 4 offers a convenient and reliable way to monitor your property.
+It is made of plastic and comes with a 1-year limited warranty for added peace of mind.
+
+  Latency: 705.02ms | Input tokens: 515 | Output tokens: 104 | Cost: $2.481e-05
+  Words: 85 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 41: Corsair K100 RGB Keyboard
+============================================================
+
+The Corsair K100 RGB Keyboard is a high-performance device designed for heavy use.
+Its aluminum frame provides a sturdy base, giving the keyboard a solid large-capacity form factor.
+Equipped with Cherry MX Speed switches, this keyboard delivers swift and precise key actuation, while its 4000 Hz polling rate ensures seamless communication between the keyboard and computer.
+The brushed aluminum finish adds a touch of style to this feature-rich keyboard.
+With a 2-year limited warranty, the Corsair K100 RGB Keyboard offers long-term reliability and peace of mind.
+
+  Latency: 715.26ms | Input tokens: 515 | Output tokens: 111 | Cost: $2.544e-05
+  Words: 86 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 42: Logitech MX Master 3S
+============================================================
+
+The Logitech MX Master 3S features an 8K DPI sensor for precise tracking and an advanced MagSpeed scroll wheel that allows for smooth and effortless navigation.
+This wireless mouse connects to your computer via Logitech Bolt or Bluetooth technology, offering a reliable and secure connection.
+The mouse is crafted from high-quality plastic and is available in multiple color options.
+The Logitech MX Master 3S is backed by a 1-year limited warranty.
+
+  Latency: 628.16ms | Input tokens: 517 | Output tokens: 90 | Cost: $2.361e-05
+  Words: 71 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 43: Razer DeathAdder V3 Pro
+============================================================
+
+The Razer DeathAdder V3 Pro is an ultralight gaming mouse, weighing just 63 grams, making it perfect for marathon gaming sessions.
+Its 30K DPI Focus Pro sensor ensures precise and accurate control, while its ergonomic design fits comfortably in your hand.
+Crafted with durable plastic, this mouse is built to last.
+Furthermore, its long-lasting battery power means you can game without interruption.
+The Razer DeathAdder V3 Pro is covered by a 2-year warranty for added peace of mind.
+
+  Latency: 842.23ms | Input tokens: 520 | Output tokens: 106 | Cost: $2.514e-05
+  Words: 78 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 44: Samsung 980 Pro 2 TB NVMe SSD
+============================================================
+
+The Samsung 980 Pro 2 TB NVMe SSD features a high-speed connection with PCIe 4.0 and delivers exceptional performance with read speeds up to 7,000 MB/s.
+Its nickel coating improves durability and resistance to wear.
+Built with a robust PCB and reliable NAND flash, this drive provides a long-lasting battery life with smooth and uninterrupted performance.
+Backed by a 5-year limited warranty, the Samsung 980 Pro 2 TB NVMe SSD is a reliable storage solution.
+
+  Latency: 690.3ms | Input tokens: 531 | Output tokens: 100 | Cost: $2.493e-05
+  Words: 75 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 45: Seagate Portable 5 TB HDD
+============================================================
+
+The Seagate Portable 5 TB HDD is a reliable and high-capacity external hard drive.
+Offering a plug-and-play experience, this drive connects seamlessly via USB 3.0 to any compatible device, supporting 2.5-inch form factors.
+The drive features a durable plastic shell that protects its contents.
+Seagate provides a 1-year limited warranty, ensuring customer satisfaction.
+With a 4.7/5 rating, this drive has established a strong reputation for performance and quality.
+
+  Latency: 939.43ms | Input tokens: 529 | Output tokens: 99 | Cost: $2.478e-05
+  Words: 68 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 46: SanDisk Extreme PRO 128 GB SDXC
+============================================================
+
+The SanDisk Extreme PRO 128 GB SDXC is a high-performance memory card designed for professionals and serious photographers.
+Featuring UHS-I U3 technology, it delivers read speeds of up to 200 MB/s.
+Engineered to withstand harsh environments, it is waterproof and built to protect your precious memories.
+The long-lasting design ensures a reliable performance throughout your busy shoots.
+Backed by a lifetime limited warranty, you can trust in SanDisk's commitment to quality.
+
+  Latency: 677.38ms | Input tokens: 520 | Output tokens: 94 | Cost: $2.406e-05
+  Words: 71 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 47: Kingston Fury Beast 32 GB DDR5
+============================================================
+
+The Kingston Fury Beast 32 GB DDR5 offers high-speed performance with a data transfer rate of 6000 MT/s, making it suitable for demanding systems.
+It supports Intel's XMP 3.0 standard, allowing for effortless customization of overclocking settings.
+A low-profile heat spreader made of aluminum helps to efficiently dissipate heat, maintaining a stable and efficient system.
+Backed by a lifetime warranty, this module is built to last.
+
+  Latency: 941.45ms | Input tokens: 524 | Output tokens: 91 | Cost: $2.391e-05
+  Words: 66 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 48: Acer Predator XB273U 27″ Monitor
+============================================================
+
+The Acer Predator XB273U 27" Monitor boasts a high-resolution display at 2560×1440, paired with a fast 170Hz refresh rate on an IPS panel.
+HDR400 content is skillfully handled, while G-Sync compatibility ensures smooth gameplay.
+This large-capacity monitor is supported by a durable plastic and metal stand.
+Acer's 3-year warranty provides peace of mind for long-term use.
+
+  Latency: 568.6ms | Input tokens: 526 | Output tokens: 85 | Cost: $2.343e-05
+  Words: 56 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 49: BenQ PD2725U 27″ Monitor
+============================================================
+
+The BenQ PD2725U 27" Monitor features a 4K UHD IPS display, providing clear and vivid visuals, while its 98% P3 color gamut ensures accurate and consistent color representation.
+The monitor is also equipped with Thunderbolt 3 connectivity for seamless data transfer and high-speed device charging.
+Available in multiple color options, this monitor offers a sleek and modern look.
+With its durable metal stand, the BenQ PD2725U provides a sturdy foundation for your workspace.
+This monitor is backed by a 3-year warranty for added peace of mind.
+
+  Latency: 746.05ms | Input tokens: 524 | Output tokens: 118 | Cost: $2.634e-05
+  Words: 86 | Fluency: good | Tone: good | Length: good
+
+============================================================
+Product 50: ASUS ProArt PA278QV Monitor
+============================================================
+
+The ASUS ProArt PA278V Monitor features a 27-inch 2560x1440 IPS display that delivers vibrant color accuracy, with a color gamut of 100% sRGB.
+Its precision clarity is further enhanced by the Calman Verified certification, which assures high color quality.
+The sturdy metal stand Keeps the monitor securely in place while withstanding regular use, owing to its light weight making it portable and easy to position.
+The entire system is backed by a comprehensive 3-year warranty that covers all parts and labor.
+
+  Latency: 1003.74ms | Input tokens: 524 | Output tokens: 107 | Cost: $2.535e-05
+  Words: 81 | Fluency: good | Tone: good | Length: good
+
